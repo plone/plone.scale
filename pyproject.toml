@@ -122,7 +122,7 @@ Zope = [
 ]
 python-dateutil = ['dateutil']
 pytest-plone = ['pytest', 'zope.pytestlayer', 'plone.testing', 'plone.app.testing']
-ignore-packages = ['plone.protect', 'persistent', 'ZODB']
+ignore-packages = ['plone.protect', 'persistent', 'ZODB', 'setuptools']
 Pillow = ['PIL']
 
 ##
