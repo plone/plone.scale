@@ -2,7 +2,6 @@ from pathlib import Path
 from setuptools import find_packages
 from setuptools import setup
 
-
 version = "4.3.2.dev0"
 
 long_description = (
@@ -32,27 +31,32 @@ setup(
         "Environment :: Web Environment",
         "Framework :: Plone",
         "Framework :: Plone :: 6.0",
+        "Framework :: Plone :: 6.1",
         "Framework :: Plone :: Core",
         "Framework :: Zope :: 5",
-        "License :: OSI Approved :: BSD License",
         "Operating System :: OS Independent",
         "Programming Language :: Python",
-        "Programming Language :: Python :: 3.8",
         "Programming Language :: Python :: 3.9",
         "Programming Language :: Python :: 3.10",
         "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
     ],
     keywords="image scaling",
     author="Plone Foundation",
     author_email="plone-developers@lists.sourceforge.net",
-    url="https://pypi.org/project/plone.scale",
-    license="BSD",
+    project_urls={
+        "Source": "https://github.com/plone/plone.scale",
+        "Issues": "https://github.com/plone/Products.CMFPlone/issues",
+        "Changelog": "https://github.com/plone/plone.scale/blob/4.x/CHANGES.rst",
+    },
+    license_expression="BSD-3-Clause",
     packages=find_packages("src"),
     namespace_packages=["plone"],
     package_dir={"": "src"},
     include_package_data=True,
     zip_safe=False,
-    python_requires=">=3.8",
+    python_requires=">=3.9",
     install_requires=[
         "Pillow",
         "lxml",

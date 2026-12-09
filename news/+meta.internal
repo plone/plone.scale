@@ -1,0 +1,1 @@
+Update configuration files with plone.meta 2.13.2, and use the license expression BSD-3-Clause. Test with Plone 6.0 and 6.1 on Python 3.9 to 3.13; Python 3.8 is no longer supported. @jladage

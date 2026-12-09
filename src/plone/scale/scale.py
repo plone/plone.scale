@@ -12,7 +12,6 @@ import sys
 import typing
 import warnings
 
-
 try:
     # Pillow 9.1.0+
     LANCZOS = PIL.Image.Resampling.LANCZOS
@@ -590,7 +589,7 @@ def scale_svg_image(
     target_width: typing.Union[None, int],
     target_height: typing.Union[None, int],
     mode: str = "contain",
-) -> typing.Tuple[bytes, typing.Tuple[int, int]]:
+) -> tuple[bytes, tuple[int, int]]:
     """Scale and crop a SVG image to another display size.
 
     This is all about scaling for the display in a web browser.
